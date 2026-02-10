@@ -1,0 +1,21 @@
+/* Force light background on mermaid diagrams */
+
+.mermaid {
+  background-color: #ffffff !important;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.mermaid .node rect,
+.mermaid .node polygon {
+  fill: #e8e8e8 !important;
+  stroke: #333 !important;
+}
+
+.mermaid text {
+  fill: #1e1e1e !important;
+}
+
+.mermaid .edgePath .path {
+  stroke: #333 !important;
+}
